@@ -1,0 +1,9 @@
+crewai
+fastapi
+uvicorn
+pydantic
+litellm
+langchain-openai
+sqlalchemy
+reportlab
+'litellm[proxy]'
